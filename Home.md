@@ -3,8 +3,8 @@ Welcome to the kathysierra wiki!
 
 Part - 1
 
- OCA 
-     * 1. Declaration and Access Control 
+ **OCA** 
+* 1. Declaration and Access Control 
      *  2. Object Orientation
      *  3. Assignment
      *  4. Operators
