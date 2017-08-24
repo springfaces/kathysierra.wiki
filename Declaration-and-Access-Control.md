@@ -1,6 +1,5 @@
 ### Certification Objective
-
-    * Identifier and keywords
+ * Identifier and keywords
     * javac, java, main() and imports
     * Declare Classes and interfaces
     * Declare Class Members
