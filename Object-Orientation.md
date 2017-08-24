@@ -1,6 +1,8 @@
 ### Object Orientation 
-     
-     Encapsulation
+    
+
+ 
+    * Encapsulation
      * Inheritance and Polymorphism 
            **IS-A Relationship**
            **HAS-A Relationship**
