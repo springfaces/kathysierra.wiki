@@ -33,3 +33,11 @@ Like all programming languages, java has set of build in keywords. These keyword
  Center to java and other OO language is the concept of inheritance, which allows code defined in one class to be reused in other classes. In Java, you can define in general super class and then extend it with more specific subclasses. The superclass knows nothing of the classes that inherit from it, but all the subclasses that inherit form supercalss is automatically given accessible instance variables and methods define in the superclass. Subclass is also free to override the superclass methods.
 
 **Interfaces**
+One of the spectacular concept of inheritance is Interfaces, which are like 100% abstract superclasss that defines the method a subclass must support. In other words the defined method need to be implemented by the inherited class. In generally speaking the interface defines an empty method with no implementation and the inherited class need to define the implementation. A lot more to discuss in detail about it in coming chapters... be ready!
+
+**Find Other Classes**
+ As we'll see later in the book, it's a good idea to make your classes cohesive. That means every class should have a focused set of responsibility, Need to have clear idea of what you want to do and related to that classes should define a meaning, goal and a purpose. 
+
+**Certification Objective**
+***
+ 
