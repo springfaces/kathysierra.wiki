@@ -22,5 +22,10 @@ Java Refresher
   * Behavior: When a programmer creates a class, she creates methods for that class. Methods are where the class logic is stored and where the real work gets done. They are where algorithms get executed and data gets manipulated.
 
 
+### Identifiers and keywords 
  
- 
+ All the java components we just talked about- classes, variables and methods need names, In java these names are called java identifiers, and, as you might expect there are rules for what's legal though, java programmers have crated conventions for naming methods, variables and classes.
+
+Like all programming languages, java has set of build in keywords. These keywords must not be used as identifiers. Later in this chapter we'll review the details of these naming rules, conventions, and the java keywords.
+
+
