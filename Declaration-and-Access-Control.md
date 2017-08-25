@@ -38,6 +38,63 @@ One of the spectacular concept of inheritance is Interfaces, which are like 100%
 **Find Other Classes**
  As we'll see later in the book, it's a good idea to make your classes cohesive. That means every class should have a focused set of responsibility, Need to have clear idea of what you want to do and related to that classes should define a meaning, goal and a purpose. 
 
-**Certification Objective**
-***
+### **Certification Objective**
+
+    1.2 Define the structure of a java class
+    2.1 Declare and initialize a variable 
+
+Java Identifiers, The two aspects of java identifiers that we cover here are 
+
+ * Legal Identifiers: The rules the compiler uses to determine whether a name is legal 
+ * Oracle java code Conventions : Oracle recommendation for naming classes, variables and methods. We typically adhere to these standards through out the book, except when we're trying to show you how a tricky exam question might be coded. You won't be asked question about java Code Conventions, but we strongly recommend that you see them.
+
+
+### Legal Identifers
+
+Technically legal identifier must be composed of only unicode character, number, currency and connecting character (underscore). Below are the set of rules that makeup a legal Identifier.
+
+
+    * Identifier must start with a letter, a currency character$ or a connecting character such as underscore _. Identifier cannot start with digit.
+
+    * After the first character, identifier can contain any number of currency, number and connecting charactes.
+
+    * In practice, there is no limit to the number of character an identifier can contain.
+   
+    * You can't just use a keyword as an identifier. 
+
+    * Identifiers in java are case sensitive. 
+
+
+**Complete list of Java Keywords**
+
+  *   Datatypes: byte, short, int, long, float, double, char, boolean   8
+
+  *   flow-control: if, else, for, switch, case, default, break, continue, while, do  10
+
+  * class-level: class, abstract, package, import, extends, implements, enum, final, interface 9 
+
+  * exceptions: try, catch, finally, throw, throws, assert  6 
+
+  * access specifiers: public, private, protected, native, synchronized, volatile, transient, strictfp, native 9
+ 
+  *  return type: void, return   1
+   
+  * Object: this, super, new, instanceof 3 
+
+  * reserved keyword: goto, const 2
+
+   
+
+ **Classes and interfaces** The first letter should be capitalized, and if several words are linked together to form the name, The first letter of the inner words should be upper case(a format that's sometimes called "CamelCase"). For classes, the names should typically be nouns. Here's are some examples 
+       Car, Animal, Report, Organization.
+
+* For interfaces, the names should typically be adjectives, like these:
+           Runnable, Serialization
+
+Methods: First letter should be lowercase and the camelcase standards
+         getBalance(), totalAmount()
+
+
+
+  
  
