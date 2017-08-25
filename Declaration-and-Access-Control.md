@@ -29,3 +29,7 @@ Java Refresher
 Like all programming languages, java has set of build in keywords. These keywords must not be used as identifiers. Later in this chapter we'll review the details of these naming rules, conventions, and the java keywords.
 
 
+**Inheritance** 
+ Center to java and other OO language is the concept of inheritance, which allows code defined in one class to be reused in other classes. In Java, you can define in general super class and then extend it with more specific subclasses. The superclass knows nothing of the classes that inherit from it, but all the subclasses that inherit form supercalss is automatically given accessible instance variables and methods define in the superclass. Subclass is also free to override the superclass methods.
+
+**Interfaces**
