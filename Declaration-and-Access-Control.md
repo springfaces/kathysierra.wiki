@@ -121,7 +121,33 @@ Technically legal identifier must be composed of only unicode character, number,
 
 
 ### Using public static void main(String []args)  
-   The 
+   The use of main() method is simple dont expect the question on it .
+Other version of main() with other signature is perfectly valid and legal, but they're treated as normal method. The following are legal declaration for special main()
+
+
+For OCA exam the only other thing that's important is that main() can be overlaoded we will cover in overloading concept
+
+### Import statements and JAVA API
+
+ 
+### Static Imports 
+
+* Let's look at whats happening in the code that's using that static import feature:
+
+* Even thought the feature is commonly static import the syntax must be import static followed by the fully qualified name of the static member you wan to import, or a wildcard. In this case, we're doing a static import on the System class out object.
+
+* java.lang.Integer class. The static import statement use the wildcard to say I wan to do static imports of ALL the static members in the class. 
+
 
   
- 
+ 🥇  ### Exam watch 
+
+As you've seen, when using import and import static statement, sometimes you can use the wildcard characters * to do some simple searching for you. As you saw earlier, If you want to "Search through the java.util.package for class names" you can say this..
+   import java.util.*;  // search the util package
+   
+  import static java.lang.Integer.*;
+
+  import java.*; //legal but will not search across packages 
+
+
+
