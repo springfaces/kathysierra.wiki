@@ -91,8 +91,34 @@ Technically legal identifier must be composed of only unicode character, number,
 * For interfaces, the names should typically be adjectives, like these:
            Runnable, Serialization
 
-Methods: First letter should be lowercase and the camelcase standards
+* Methods: First letter should be lowercase and the camelcase standards
          getBalance(), totalAmount()
+
+* Variables: The first letter should be lowercase, and then normal Camelcase standards, a meaningful names.
+
+* Constants: Java constants are created by marking variables static and final. They should be named with Uppercase and Underscore
+           MAX_LENGTH, MAX_HEIGHT, 
+
+
+
+## Source file declaration Rules
+ 
+* There can be only one public class per source code file
+
+* Comments can appear at the beginning or end any where if you requrie
+
+* If a public class is in a file, then the name of the file should match the name of the public class. 
+
+* If a class is a part of the package then the package should appear in the first line of the source code.
+
+* If there are any imports the import statements should go in between class declaration and package statement. If there is no package in the source code then the import statement will be the first section of the source code
+
+* import and package statements apply to all classes with in the source code file in other words there's no way to declare classes in  file and have them in different package or use different imports
+
+* A source code file can have more than one non public classes
+
+* Files with no public classes can have a name that does not match any of the classes in the file. 
+
 
 
 
